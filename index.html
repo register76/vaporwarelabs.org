@@ -95,6 +95,33 @@
 
         <div class="status-grid">
           <article class="status-card">
+            <span class="status-dot operational"></span>
+            <div>
+              <h3>vaporGROW</h3>
+              <p>Operational</p>
+              <small>Tracking garden conditions and battery performance every five minutes.</small>
+            </div>
+          </article>
+
+          <article class="status-card">
+            <span class="status-dot operational"></span>
+            <div>
+              <h3>vaporLENS</h3>
+              <p>Operational</p>
+              <small>Capturing wide-angle photos for vaporGROW every 15 minutes.</small>
+            </div>
+          </article>
+
+          <article class="status-card">
+            <span class="status-dot experimental"></span>
+            <div>
+              <h3>vaporAI</h3>
+              <p>Experimental</p>
+              <small>Testing local language models against eight garden telemetry cases.</small>
+            </div>
+          </article>
+
+          <article class="status-card">
             <span class="status-dot active"></span>
             <div>
               <h3>vaporCAM</h3>
@@ -131,15 +158,6 @@
           </article>
 
           <article class="status-card">
-            <span class="status-dot experimental"></span>
-            <div>
-              <h3>vaporAI</h3>
-              <p>Experimental</p>
-              <small>Local RAG, model evaluation, private engineering memory, and self-hosted inference.</small>
-            </div>
-          </article>
-
-          <article class="status-card">
             <span class="status-dot operational"></span>
             <div>
               <h3>Project Vapor</h3>
@@ -163,6 +181,57 @@
         </header>
 
         <div class="project-grid">
+          <article class="project-card">
+            <div class="card-topline">
+              <span class="pill active-pill">Active Development</span>
+              <span class="project-icon" aria-hidden="true">⌁</span>
+            </div>
+            <p class="project-type">Environmental Monitoring</p>
+            <h3>vaporGROW</h3>
+            <p>An ESP32 sensor node reports to a self-hosted dashboard. A day of temperature and humidity plots sits alongside the latest garden photo.</p>
+            <ul>
+              <li>Temperature, relative humidity and pressure</li>
+              <li>Dew point, vapor pressure deficit and pressure trends</li>
+              <li>Battery readings during Wi-Fi activity and at sleep entry</li>
+            </ul>
+            <p class="card-focus"><strong>Next up</strong> · Outdoor solar testing, then soil moisture and rainfall sensing.</p>
+          </article>
+
+          <article class="project-card">
+            <div class="card-topline">
+              <span class="pill active-pill">Active Development</span>
+              <span class="project-icon" aria-hidden="true">◉</span>
+            </div>
+            <p class="project-type">Garden Imaging</p>
+            <h3>vaporLENS</h3>
+            <p>A Raspberry Pi takes a photo every quarter hour, saves the original locally and sends a signed image to vaporGROW.</p>
+            <ul>
+              <li>Wide-angle IMX708 camera with autofocus</li>
+              <li>2304 × 1296 JPEG images with UTC timestamps</li>
+              <li>Local archive retained if an upload fails</li>
+            </ul>
+            <p class="card-focus"><strong>Next up</strong> · Turn a day of still frames into a time-lapse.</p>
+          </article>
+
+          <article class="project-card">
+            <div class="card-topline">
+              <span class="pill experiment-pill">Experimental</span>
+              <span class="project-icon" aria-hidden="true">✦</span>
+            </div>
+            <p class="project-type">Artificial Intelligence</p>
+            <h3>vaporAI</h3>
+            <p>
+              Can a local model write a trustworthy morning garden briefing?
+              We compare its claims with the sensor readings behind them.
+            </p>
+            <ul>
+              <li>Local inference with Ollama and Open WebUI</li>
+              <li>Eight repeatable tests for Llama and Qwen models</li>
+              <li>Checks for invented measurements and incorrect signs</li>
+              <li>Document retrieval for engineering research</li>
+            </ul>
+          </article>
+
           <article class="project-card featured">
             <div class="card-topline">
               <span class="pill active-pill">Active Development</span>
@@ -285,25 +354,6 @@
 
 
 
-
-          <article class="project-card">
-            <div class="card-topline">
-              <span class="pill experiment-pill">Experimental</span>
-              <span class="project-icon" aria-hidden="true">✦</span>
-            </div>
-            <p class="project-type">Artificial Intelligence</p>
-            <h3>vaporAI</h3>
-            <p>
-              A private, self-hosted AI platform running local language models and
-              Retrieval-Augmented Generation.
-            </p>
-            <ul>
-              <li>Ollama and Open WebUI</li>
-              <li>Local language models</li>
-              <li>RAG over approved documentation</li>
-              <li>Private engineering-memory assistant</li>
-            </ul>
-          </article>
 
           <article class="project-card">
             <div class="card-topline">
@@ -487,8 +537,11 @@
           <h2 id="focus-title">Where the lab is spending its energy</h2>
         </div>
         <ul class="focus-list">
+          <li>Measuring how much charge vaporGROW recovers during daylight</li>
+          <li>Checking vaporLENS image quality from dusk through sunrise</li>
+          <li>Comparing vaporAI briefings with recorded garden conditions</li>
           <li>Stabilizing vaporCAM toward v0.8</li>
-          <li>Expanding vaporFUND multi-account portfolio workflows</li>
+          <li>Refining multi-account allocation in vaporFUND</li>
           <li>Building the VaporEYES power/electronics chassis</li>
           <li>Developing autonomous VaporEYES behavior</li>
           <li>Preparing VaporEYES for camera-based person tracking</li>
